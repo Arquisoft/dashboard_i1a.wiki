@@ -1,4 +1,4 @@
-# Data send
+# Data send with Lambda Architecture
 Once the systems are integrated, the data flow will be **half of a lambda architecture**. This is because the participation system sends the data to the dashboard in two different ways.
 
 ## Batch layer
